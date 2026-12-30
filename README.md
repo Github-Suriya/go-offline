@@ -1,5 +1,9 @@
 # go-offline
 
+[![CI](https://github.com/Github-Suriya/go-offline/actions/workflows/ci.yml/badge.svg)](https://github.com/Github-Suriya/go-offline/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/go-offline.svg)](https://www.npmjs.com/package/go-offline)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 The easiest way to make your website work offline.
 
 `go-offline` is a production-ready npm package that helps developers add offline support to websites and frontend apps without hand-rolling service workers from scratch. It combines a small runtime API with an optional CLI so setup can stay simple without pretending browser code can generate project files by magic.
