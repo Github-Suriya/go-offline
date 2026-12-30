@@ -1,87 +1,87 @@
 {
-  "name": "go-offline",
-  "version": "0.1.0",
-  "description": "The easiest way to make your website work offline.",
-  "keywords": [
-    "offline",
-    "pwa",
-    "service-worker",
-    "react",
-    "vite",
-    "offline-support",
-    "offline-first",
-    "runtime-caching",
-    "precache",
-    "web-app",
-    "frontend",
-    "progressive-web-app",
-    "installable",
-    "fallback-page",
-    "laravel",
-    "php"
-  ],
-  "homepage": "https://github.com/Github-Suriya/go-offline",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Github-Suriya/go-offline.git"
-  },
-  "bugs": {
-    "url": "https://github.com/Github-Suriya/go-offline/issues"
-  },
-  "license": "MIT",
-  "author": "Suriya M (Github-Suriya)",
-  "type": "module",
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
-  "bin": {
-    "go-offline": "./dist/cli.js"
-  },
-  "files": [
-    "dist",
-    "templates",
-    "examples",
-    "README.md",
-    "CHANGELOG.md",
-    "LICENSE"
-  ],
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
-    },
-    "./package.json": "./package.json"
-  },
-  "sideEffects": false,
-  "engines": {
-    "node": ">=18"
-  },
-  "scripts": {
-    "build": "tsup",
-    "clean": "powershell -NoProfile -Command \"if (Test-Path dist) { Remove-Item dist -Recurse -Force }\"",
-    "dev": "tsup --watch",
-    "typecheck": "tsc --noEmit",
-    "lint": "tsc --noEmit",
-    "prepublishOnly": "npm run clean && npm run build && npm run typecheck",
-    "verify": "node ./scripts/verify-package.mjs"
-  },
-  "peerDependencies": {
-    "react": ">=18"
-  },
-  "peerDependenciesMeta": {
-    "react": {
-      "optional": true
-    }
-  },
-  "dependencies": {
-    "prompts": "^2.4.2"
-  },
-  "devDependencies": {
-    "@types/node": "^22.14.0",
-    "@types/prompts": "^2.4.9",
-    "@types/react": "^19.1.2",
-    "tsup": "^8.0.2",
-    "typescript": "^5.8.3"
-  }
+    "name":  "go-offline",
+    "version":  "0.1.0",
+    "description":  "The easiest way to make your website work offline.",
+    "keywords":  [
+                     "offline",
+                     "pwa",
+                     "service-worker",
+                     "react",
+                     "vite",
+                     "offline-support",
+                     "offline-first",
+                     "runtime-caching",
+                     "precache",
+                     "web-app",
+                     "frontend",
+                     "progressive-web-app",
+                     "installable",
+                     "fallback-page",
+                     "laravel",
+                     "php"
+                 ],
+    "homepage":  "https://github.com/Github-Suriya/go-offline",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/Github-Suriya/go-offline.git"
+                   },
+    "bugs":  {
+                 "url":  "https://github.com/Github-Suriya/go-offline/issues"
+             },
+    "license":  "MIT",
+    "author":  "Suriya M (Github-Suriya)",
+    "type":  "module",
+    "main":  "./dist/index.cjs",
+    "module":  "./dist/index.js",
+    "types":  "./dist/index.d.ts",
+    "bin":  {
+                "go-offline":  "./dist/cli.js"
+            },
+    "files":  [
+                  "dist",
+                  "templates",
+                  "examples",
+                  "README.md",
+                  "CHANGELOG.md",
+                  "LICENSE"
+              ],
+    "exports":  {
+                    ".":  {
+                              "types":  "./dist/index.d.ts",
+                              "import":  "./dist/index.js",
+                              "require":  "./dist/index.cjs"
+                          },
+                    "./package.json":  "./package.json"
+                },
+    "sideEffects":  false,
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "scripts":  {
+                    "build":  "tsup",
+                    "clean":  "node -e \"import(\u0027node:fs\u0027).then(fs=\u003efs.rmSync(\u0027dist\u0027,{recursive:true,force:true}))\"",
+                    "dev":  "tsup --watch",
+                    "typecheck":  "tsc --noEmit",
+                    "lint":  "tsc --noEmit",
+                    "prepublishOnly":  "npm run clean \u0026\u0026 npm run build \u0026\u0026 npm run typecheck",
+                    "verify":  "node ./scripts/verify-package.mjs"
+                },
+    "peerDependencies":  {
+                             "react":  "\u003e=18"
+                         },
+    "peerDependenciesMeta":  {
+                                 "react":  {
+                                               "optional":  true
+                                           }
+                             },
+    "dependencies":  {
+                         "prompts":  "^2.4.2"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^22.14.0",
+                            "@types/prompts":  "^2.4.9",
+                            "@types/react":  "^19.1.2",
+                            "tsup":  "^8.0.2",
+                            "typescript":  "^5.8.3"
+                        }
 }
